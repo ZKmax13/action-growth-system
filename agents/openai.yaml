@@ -1,0 +1,4 @@
+interface:
+  display_name: "行动系统闭环"
+  short_description: "通过行为科学建立可持续的行动与习惯反馈系统"
+  default_prompt: "用行动系统闭环诊断我当前卡住的行动问题。"
